@@ -1,0 +1,13 @@
+<edges>
+    <!-- 交差点に向かう道路 -->
+    <edge id="N_to_C" from="north" to="center" priority="78" numLanes="3" speed="13.89" />
+    <edge id="S_to_C" from="south" to="center" priority="78" numLanes="3" speed="13.89" />
+    <edge id="E_to_C" from="east"  to="center" priority="78" numLanes="3" speed="13.89" />
+    <edge id="W_to_C" from="west"  to="center" priority="78" numLanes="3" speed="13.89" />
+
+    <!-- 交差点から出ていく道路 -->
+    <edge id="C_to_N" from="center" to="north" priority="78" numLanes="3" speed="13.89" />
+    <edge id="C_to_S" from="center" to="south" priority="78" numLanes="3" speed="13.89" />
+    <edge id="C_to_E" from="center" to="east"  priority="78" numLanes="3" speed="13.89" />
+    <edge id="C_to_W" from="center" to="west"  priority="78" numLanes="3" speed="13.89" />
+</edges>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/config_file.xsd">
+
+    <input>
+        <net-file value="cross.net.xml"/>
+        <route-files value="cross.rou.xml"/>
+    </input>
+
+    <time>
+        <!-- <end value="3600"/> --> <!-- この行をコメントアウト（または削除）します -->
+    </time>
+
+    <gui_only>
+        <start value="true"/>
+    </gui_only>
+
+</configuration>
+

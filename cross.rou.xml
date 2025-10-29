@@ -1,0 +1,16 @@
+<routes>
+    <!-- 車両タイプ（最高速度13.89m/s = 50km/h） -->
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="13.89" />
+
+    <!-- ルート定義 -->
+    <route id="WE" edges="W_to_C C_to_E" />
+    <route id="EW" edges="E_to_C C_to_W" />
+    <route id="NS" edges="N_to_C C_to_S" />
+    <route id="SN" edges="S_to_C C_to_N" />
+
+    <!-- 交通流の発生（10秒に1台（=360台/h）の確率で各ルートから車を発生させる） -->
+    <flow id="flow_WE" type="car" route="WE" probability="0.1" begin="0" end="3600" />
+    <flow id="flow_EW" type="car" route="EW" probability="0.1" begin="0" end="3600" />
+    <flow id="flow_NS" type="car" route="NS" probability="0.1" begin="0" end="3600" />
+    <flow id="flow_SN" type="car" route="SN" probability="0.1" begin="0" end="3600" />
+</routes>
